@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KrutiDev to Unicode: A Practical Guide for Hindi Documents</title>
+<meta name="description" content="A clear, practical guide to converting KrutiDev 010 text to Unicode Hindi for Word, office files and modern devices, with examples and checks.">
+<style>body{font-family:system-ui,Arial,sans-serif;line-height:1.6;color:#222;max-width:760px;margin:0 auto;padding:20px}h1{font-size:1.9rem;line-height:1.25}h2{font-size:1.3rem;margin-top:2rem}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:8px;text-align:left}th{background:#f2f2f2}.note{background:#f6f6f6;border-left:4px solid #666;padding:12px}code{font-family:monospace}</style>
+</head>
+<body>
+<h1>KrutiDev to Unicode: A Practical Guide for Hindi Documents</h1>
+<p>Many Hindi documents still exist in KrutiDev 010, a legacy encoding that was widely used in offices, courts and print work. The text in those files looks like ordinary English letters when the font is missing, yet it was meant to be read as Hindi. Converting it to Unicode makes the same words readable on a phone, in a browser, in Word and in Google Docs, without needing a special font on every device.</p>
+<p>That change is about encoding, not language. The words stay the same. Only the way they are stored changes. This guide explains what happens during conversion, how to do it carefully, and what to check afterwards.</p>
+<h2>Why KrutiDev Text Looks Like Random Letters</h2>
+<p>Kruti Dev 010 stores Hindi as remapped ASCII characters. In plain terms, the file holds English letters and symbols, and the KrutiDev font draws those shapes as Devanagari. The classic example is भारत, which is stored as <code>Hkkjr</code>. With the font installed, <code>Hkkjr</code> displays as भारत. Without it, you simply see <code>Hkkjr</code>.</p>
+<p>Unicode works differently. It gives each Devanagari letter its own code point, so क is always the same character, whatever font shows it. That is why Unicode Hindi displays in Mangal, Kokila, Nirmala UI and Noto Sans Devanagari, and why it can be searched, copied and shared on the web.</p>
+<h2>How to Convert KrutiDev to Unicode</h2>
+<p>Use a <a href="https://unicodekruti.com/krutidev-to-unicode-converter/">KrutiDev to Unicode converter</a> for the conversion itself. The steps below keep the work organised and reduce the risk of losing formatting or meaning.</p>
+<ol>
+<li><strong>Keep a copy of the original.</strong> Save the KrutiDev file separately before you change anything. If a passage needs a second look, you can compare it with the source.</li>
+<li><strong>Copy a small section first.</strong> Start with one paragraph rather than a whole document. Paste it into the converter and read the Unicode result carefully.</li>
+<li><strong>Check the matras and conjuncts.</strong> Pay attention to the short i matra, reph and half letters, because KrutiDev stores some of these in visual order. The converter should place them in Unicode order, but a quick read-through is still worthwhile.</li>
+<li><strong>Convert the rest in sections.</strong> Work through the document in manageable parts. This makes it easier to spot a problem and to keep tables and headings in the right place.</li>
+<li><strong>Paste into Word and set a Unicode font.</strong> Choose Mangal or Nirmala UI, then check the layout. The font choice does not change the characters, but it affects how the text looks on screen and in print.</li>
+</ol>
+<h2>Examples to Recognise</h2>
+<table>
+<tr><th>KrutiDev text</th><th>Unicode Hindi</th><th>What to notice</th></tr>
+<tr><td>Hkkjr</td><td>भारत</td><td>Four Unicode letters from five ASCII characters</td></tr>
+<tr><td>fgUnh</td><td>हिन्दी</td><td>Short i matra moves after the consonant</td></tr>
+<tr><td>dk;Z</td><td>कार्य</td><td>Reph is placed in Unicode order</td></tr>
+<tr><td>f'k{kk</td><td>शिक्षा</td><td>Conjuncts need careful checking</td></tr>
+</table>
+<p>These examples are useful for a quick sense check. If a familiar word comes out differently, stop and compare the original before you continue.</p>
+<h2>What to Check After Conversion</h2>
+<p>Read the converted text as Hindi, not as a list of characters. Look for words that seem incomplete, repeated letters, or punctuation that has moved. Check headings, names and numbers separately, because those are easy to miss in a long document. If the source used a different legacy font, such as Devlys or Chanakya, the result may not be correct, because those fonts use separate mappings.</p>
+<div class="note"><p><strong>A useful rule:</strong> if Hindi text displays correctly on a phone without installing a font, it is almost certainly Unicode. If it only displays correctly on a computer with KrutiDev installed, it is probably still in a legacy encoding.</p></div>
+<h2>Frequently Asked Questions</h2>
+<h3>Is this the same as translation?</h3>
+<p>No. Translation changes the language, for example English into Hindi. Conversion changes only the encoding. The Hindi words and their meaning stay the same.</p>
+<h3>Does the font change the result?</h3>
+<p>No, for Unicode input the font does not change the stored characters. Mangal, Nirmala UI and Kokila all use the same Unicode code points. The font affects appearance, not the underlying text.</p>
+<h3>Can I convert a whole Word file at once?</h3>
+<p>You can work through a file in sections, which is safer for long documents. Keep the original, check each section, and confirm that tables, headings and page breaks still look right after the text is pasted back.</p>
+<h3>What if the output still looks wrong?</h3>
+<p>First check whether the source was really KrutiDev 010. If it was Devlys, Chanakya or Shree-Lipi, use the converter or method for that encoding. Also check for unusual characters and mixed scripts in the original, and convert a short test passage before you repeat the whole file.</p>
+<p>Handled carefully, KrutiDev to Unicode conversion turns a fragile legacy file into a modern document that can be read, searched and shared without special software.</p>
+</body>
+</html>
